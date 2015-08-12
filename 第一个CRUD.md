@@ -47,7 +47,7 @@ StudentController简单实现增删改查
     }
 
 ##查询GET
-   @ResponseBody
+    @ResponseBody
     @RequestMapping(value = "/student/{id}", method = RequestMethod.GET, produces = "application/json; charset=utf-8")
     @ApiOperation(value = "获取学生信息", httpMethod = "GET", notes = "根据学生id获取学生的信息")
     public BaseResult getStudentById(@ApiParam(required = true, name = "id", value = "student id Integer")
